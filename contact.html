@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact — Smithwright Industries</title>
+<meta name="claude:search" content="Contact page of the Smithwright Industries website with role email addresses, a quote request form that builds a ready-to-send email, and a frequently asked questions list about certification, small jobs, travel, subcontracting and licensed work.">
+<meta name="description" content="Contact Smithwright Industries LLC in Newberry, Florida: contracts, general inquiries, billing, and a quote request form.">
+<meta property="og:title" content="Contact — Smithwright Industries">
+<meta property="og:description" content="Contact Smithwright Industries LLC in Newberry, Florida: contracts, general inquiries, billing, and a quote request form.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<header><div class="wrap">
+<a class="brand" href="index.html" aria-label="Smithwright Industries home"><svg width="26" height="30" viewBox="14 14 212 262" aria-hidden="true"><path d="M20 20 H220 V140 C220 210 170 250 120 270 C70 250 20 210 20 140 Z" fill="#1C1F22" stroke="#B08D57" stroke-width="10"/><path d="M54 104 C62 100 68 99 74 99 H170 V110 H157 C151 114 148 120 147 128 V136 H158 V146 H82 V136 H93 V128 C92 120 89 114 83 110 H74 C66 109 60 107 54 104 Z" fill="#B08D57"/><path d="M50 168 Q120 155 190 168 V192 Q120 179 50 192 Z" fill="#5B2C83"/></svg><b>Smithwright</b><span>Industries</span></a>
+<nav class="main" id="nav" aria-label="Main"><a href="index.html">Home</a><a href="services.html">Services</a><a href="government.html">Government</a><a href="about.html">About</a><a href="contact.html" aria-current="page">Contact</a></nav>
+<button class="menu" id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+<a class="btn p" href="contact.html#quote">Request a quote</a>
+</div></header>
+<main>
+
+<section class="phero"><div class="wrap">
+<span class="crumb">Contact</span>
+<h1>Start a conversation</h1>
+<p>Sources-sought notices, quote requests, teaming questions or a part you need made. We answer every inquiry within one business day.</p>
+</div></section>
+
+<section class="band goldband"><div class="wrap split">
+<div><h2 style="margin-bottom:16px">Email us directly</h2>
+<p style="font-size:17px">Each address reaches the founder. Use the one that fits so it gets routed fast.</p>
+<p style="font-size:17px"><strong>Smithwright Industries LLC</strong><br>Newberry, Florida 32669<br>Serving North Central Florida and nationwide</p></div>
+<div class="mails">
+<a href="mailto:contracts@smithwrightusa.com"><b>Government contracts and teaming</b><span>contracts@smithwrightusa.com</span><small>RFQs, sources sought, subcontracting</small></a>
+<a href="mailto:info@smithwrightusa.com"><b>General and commercial inquiries</b><span>info@smithwrightusa.com</span><small>Training, fabrication and consulting quotes</small></a>
+<a href="mailto:billing@smithwrightusa.com"><b>Billing</b><span>billing@smithwrightusa.com</span><small>Invoices and payment questions</small></a>
+<a href="mailto:nathan@smithwrightusa.com"><b>Nathan Smith, Founder and CEO</b><span>nathan@smithwrightusa.com</span><small>Direct line to the owner</small></a>
+</div>
+</div></section>
+
+<section class="band light" id="quote"><div class="wrap split">
+<div>
+<h2>Request a quote</h2>
+<p style="margin-top:14px">Fill this in and we'll turn it into a ready-to-send email. Nothing is sent until you send it from your own email.</p>
+<form class="rfq" id="rfq" novalidate>
+<label>Your name<input id="f-name" autocomplete="name" required></label>
+<label>Organization<input id="f-org" autocomplete="organization"></label>
+<label>Email<input id="f-email" type="email" autocomplete="email" required></label>
+<label>Phone<input id="f-phone" type="tel" autocomplete="tel"></label>
+<label>Service<select id="f-svc"><option value="medical">Medical and trauma training</option><option value="tactical">Tactical and SOF training</option><option value="exercise">Exercise and role-player support</option><option value="equipment">Equipment maintenance and repair</option><option value="fabrication">Fabrication and small-batch manufacturing</option><option value="consulting">Consulting</option><option value="teaming">Teaming / subcontracting</option><option value="other">Something else</option></select></label>
+<label>Location<input id="f-loc" placeholder="City, state or installation"></label>
+<label>Dates or timeline<input id="f-when" placeholder="For example: March 2027"></label>
+<label>Solicitation number (if any)<input id="f-sol"></label>
+<label class="full">Scope<textarea id="f-scope" placeholder="Number of students, machines or role players; the standard required; anything else we should know"></textarea></label>
+<button type="submit">Build my email</button>
+<div class="out" id="out" aria-live="polite"><strong>Your request</strong><pre id="out-text"></pre>
+<div class="row"><button type="button" id="copy" class="btn p" style="border:0">Copy text</button><a id="mail" class="btn p" style="background:var(--blk);border-color:var(--blk);color:var(--bone)" href="#">Open in my email</a></div>
+<p class="note" style="margin-top:10px">Send to contracts@smithwrightusa.com if your email app doesn't open.</p></div>
+</form>
+</div>
+<div><h3 style="margin-bottom:12px">Common questions</h3><details><summary>Is Smithwright Industries a certified SDVOSB?</summary><p>Smithwright Industries is 100% veteran-owned. Our SBA VetCert application follows our SAM.gov activation, which is in progress. Ask us for current status — this page will be updated when certification is granted.</p></details><details><summary>Do you take small jobs?</summary><p>Yes. A one-day class, a single repair or one custom part is welcome, and small requirements get a fast, simple quote.</p></details><details><summary>Do you travel?</summary><p>Yes. We are based in North Central Florida and travel nationwide for training, exercise support and assessments.</p></details><details><summary>Can you work as a subcontractor?</summary><p>Yes. We team with prime contractors on training, exercise-support and facilities vehicles. Send us the vehicle and the scope you need covered.</p></details><details><summary>Do you do licensed trade work?</summary><p>We focus on maintenance, repair, fabrication and other work that does not require a state contractor license. When a job does, we will tell you up front.</p></details><details><summary>What should I send with a quote request?</summary><p>The solicitation or a short description of the scope, location, dates, number of people or machines involved, and any standard the work must meet. The form below builds that email for you.</p></details></div>
+</div></section>
+
+</main>
+<footer><div class="wrap">
+<div class="top">
+<div><a class="brand" href="index.html"><svg width="26" height="30" viewBox="14 14 212 262" aria-hidden="true"><path d="M20 20 H220 V140 C220 210 170 250 120 270 C70 250 20 210 20 140 Z" fill="#1C1F22" stroke="#B08D57" stroke-width="10"/><path d="M54 104 C62 100 68 99 74 99 H170 V110 H157 C151 114 148 120 147 128 V136 H158 V146 H82 V136 H93 V128 C92 120 89 114 83 110 H74 C66 109 60 107 54 104 Z" fill="#B08D57"/><path d="M50 168 Q120 155 190 168 V192 Q120 179 50 192 Z" fill="#5B2C83"/></svg><b>Smithwright</b><span>Industries</span></a>
+<p style="margin-top:14px;max-width:34ch">Veteran-owned training, field support, equipment and fabrication services. Newberry, Florida.</p>
+<div class="motto">Arte et Marte</div></div>
+<div><h4>Services</h4><ul>
+<li><a href="services.html#medical">Medical and trauma training</a></li>
+<li><a href="services.html#tactical">Tactical and SOF training</a></li>
+<li><a href="services.html#exercise">Exercise and role players</a></li>
+<li><a href="services.html#equipment">Equipment maintenance</a></li>
+<li><a href="services.html#fabrication">Fabrication</a></li>
+<li><a href="services.html#consulting">Consulting</a></li></ul></div>
+<div><h4>Company</h4><ul>
+<li><a href="about.html">About</a></li>
+<li><a href="government.html">Government buyers</a></li>
+<li><a href="capability.html">Capability statement</a></li>
+<li><a href="contact.html">Contact</a></li></ul></div>
+<div><h4>Contact</h4><ul>
+<li><a href="mailto:contracts@smithwrightusa.com">contracts@smithwrightusa.com</a></li>
+<li><a href="mailto:info@smithwrightusa.com">info@smithwrightusa.com</a></li>
+<li>Newberry, Florida 32669</li></ul></div>
+</div>
+<div class="base"><span>© 2026 Smithwright Industries LLC · Florida document no. L26000606692</span><span>Veteran-owned small business</span></div>
+</div></footer>
+<script>{const m=document.getElementById('menu'),n=document.getElementById('nav');if(m)m.addEventListener('click',()=>{const o=n.classList.toggle('open');m.setAttribute('aria-expanded',o)});}</script><script>{
+const $=id=>document.getElementById(id),f=$('rfq');
+const q=new URLSearchParams(location.search).get('service');if(q&&[...$('f-svc').options].some(o=>o.value===q))$('f-svc').value=q;
+f.addEventListener('submit',e=>{e.preventDefault();
+ if(!$('f-name').value.trim()||!$('f-email').value.trim()){($('f-name').value.trim()?$('f-email'):$('f-name')).focus();return}
+ const svc=$('f-svc').selectedOptions[0].text;
+ const lines=[['Name',$('f-name').value],['Organization',$('f-org').value],['Email',$('f-email').value],['Phone',$('f-phone').value],['Service',svc],['Location',$('f-loc').value],['Timeline',$('f-when').value],['Solicitation',$('f-sol').value]].filter(x=>x[1].trim()).map(x=>x[0]+': '+x[1].trim());
+ const body=lines.join('\n')+'\n\nScope:\n'+($('f-scope').value.trim()||'(see attached)');
+ $('out-text').textContent=body;
+ const to=$('f-svc').value==='teaming'||$('f-sol').value.trim()?'contracts':'info';
+ $('mail').href='mailto:'+to+'@smithwrightusa.com?subject='+encodeURIComponent('Quote request: '+svc)+'&body='+encodeURIComponent(body);
+ $('out').classList.add('show');$('out').scrollIntoView({block:'nearest'});
+});
+$('copy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText($('out-text').textContent);$('copy').textContent='Copied'}catch(e){$('copy').textContent='Select the text above to copy'}});
+}</script>
+</body>
+</html>
